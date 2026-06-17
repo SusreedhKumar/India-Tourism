@@ -1,0 +1,11 @@
+h1{
+    text-align: center;
+}
+p{
+    color: rgb(3, 1, 17);
+}
+body{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLH0ggVzHf25tdSoSegj_Bc65lBfXZiBQ5HQ&s) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
